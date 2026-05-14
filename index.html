@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Moderno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-box">
+    <div class="icono-usuario">👤</div>
+    <h2>Iniciar Sesión</h2>
+
+    <div class="input-group">
+      <span class="icono">📧</span>
+      <input type="text" id="email" placeholder="Email ID">
+    </div>
+
+    <div class="input-group">
+      <span class="icono">🔒</span>
+      <input type="password" id="clave" placeholder="Password">
+    </div>
+
+    <button onclick="login()">Acceso</button>
+    <div class="acciones">
+      <a href="#">Has olvidado tu contraseña?</a>
+    </div>
+    <button class="register">Registrarse</button>
+
+    <div class="mensaje" id="mensaje"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
